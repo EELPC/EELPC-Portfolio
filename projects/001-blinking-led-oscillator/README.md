@@ -18,7 +18,7 @@ No component values or measurements have been supplied for this document.
 
 ## Schematic
 
-- Schematic file: [View Schematic](https://github.com/EELPC/EELPC-Portfolio/blob/main/projects/001-blinking-led-oscillator/Oscillating%20LED%20Circuit.kicad_pro)
+- Schematic file: [View Schematic](https://github.com/EELPC/EELPC-Portfolio/blob/main/projects/001-blinking-led-oscillator/Oscillating%20LED%20Circuit%20Schematic.kicad_pro)
 - Notes: Only the oscillating LED circuit with tactile buttons was implemented. The file also includes an oscillating circuit with a capacitor, which was not implemented.
 
 ## Simulation
