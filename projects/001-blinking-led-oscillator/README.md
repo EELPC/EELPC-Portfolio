@@ -1,0 +1,78 @@
+# Project 001 — Blinking LED oscillator
+
+## Overview
+
+A transistor-based blinking LED oscillator built on a breadboard.
+
+## Components
+
+- Transistors
+- Resistors
+- Capacitors
+- LEDs
+- Tactile push buttons
+- Breadboard
+- Jumper wires
+
+No component values or measurements have been supplied for this document.
+
+## Schematic
+
+- Schematic file or link: [Add when available]
+- Notes: [Describe the verified circuit and label any unresolved details]
+
+## Simulation
+
+- Simulator and version: [Add if used]
+- Simulation files: [Add file or link if available]
+- Setup and results: [Document verified outcomes]
+
+## Build
+
+The project was built on a breadboard using the components listed above.
+
+- Build notes: [Add verified assembly steps]
+- Build photos: [Add links when available]
+- Changes from the schematic or simulation: [Document, or mark not applicable]
+
+## Testing
+
+- Test procedure: [Add]
+- Observations: [Add verified observations]
+- Measurements and equipment: [Add if available]
+- Result: [Record after testing]
+
+## Lessons learned
+
+[Add lessons confirmed by the project contributors.]
+
+## Challenges
+
+[Add challenges and how they were addressed.]
+
+## PCB design
+
+**NOT APPLICABLE** — this project was built on a breadboard.
+
+## 3D models
+
+**NOT APPLICABLE** — no 3D model is part of this project.
+
+## Fabrication
+
+**NOT APPLICABLE** — no PCB or other fabricated part is part of this project.
+
+## Contributors
+
+| Member | Contribution |
+| --- | --- |
+| [Add contributor] | [Add contribution] |
+
+## Status
+
+[To be confirmed by the project contributors.]
+
+## Supporting folders
+
+- [Shared assets](../../assets/README.md)
+- [Shared resources](../../resources/README.md)
