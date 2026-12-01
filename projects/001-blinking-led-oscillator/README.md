@@ -70,7 +70,7 @@ The project was built on a breadboard using the components listed above.
 
 ## Status
 
-[To be confirmed by the project contributors.]
+Completed ✅
 
 ## Supporting folders
 
