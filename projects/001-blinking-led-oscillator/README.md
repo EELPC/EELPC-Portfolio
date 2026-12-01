@@ -2,7 +2,7 @@
 
 ## Overview
 
-A transistor-based blinking LED oscillator built on a breadboard.
+A transistor-based blinking LED oscillating circuit built on a breadboard.
 
 ## Components
 
