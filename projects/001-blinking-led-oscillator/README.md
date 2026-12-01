@@ -37,7 +37,7 @@ The project was built on a breadboard using the components listed above.
 
 ## Testing
 
-- Test video: [Test video](https://github.com/EELPC/EELPC-Portfolio/blob/main/projects/001-blinking-led-oscillator/Test%20Video%201.mp4)
+- Test video: [Test video 1](https://github.com/EELPC/EELPC-Portfolio/blob/main/projects/001-blinking-led-oscillator/Test%20Video%201.mp4)
 - Observations: [Add verified observations]
 - Measurements and equipment: [Add if available]
 - Result: [Record after testing]
