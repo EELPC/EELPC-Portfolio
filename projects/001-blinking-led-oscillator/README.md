@@ -32,8 +32,8 @@ No component values or measurements have been supplied for this document.
 The project was built on a breadboard using the components listed above.
 
 - Build notes: [Add verified assembly steps]
-- Build photos: [Add links when available]
-- Changes from the schematic or simulation: [Document, or mark not applicable]
+- Build photos: [Build image 1](https://github.com/EELPC/EELPC-Portfolio/blob/main/projects/001-blinking-led-oscillator/Build%20Image.jpeg)
+- Changes from the schematic or simulation: [The Oscillating circuit using with a capacitor was not implemented, only the circuit using tactile buttons was built]
 
 ## Testing
 
@@ -66,7 +66,7 @@ The project was built on a breadboard using the components listed above.
 
 | Member | Contribution |
 | --- | --- |
-| [Add contributor] | [Add contribution] |
+| [Lucas Abena] | [Schematic diagram] |
 
 ## Status
 
