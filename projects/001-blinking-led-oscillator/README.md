@@ -6,7 +6,7 @@ A transistor-based blinking LED oscillating circuit built on a breadboard.
 
 ## Components
 
-- Transistors
+- NPN Transistors
 - Resistors
 - Capacitors
 - LEDs
@@ -73,6 +73,8 @@ After integrating the switches, we completed the circuit connections and prepare
   iii) Applying a control signal to a transistor base caused the associated LED to switch OFF.
   
 - Measurements and equipment:
+
+  Multimeter, 
   Supply Voltage - 5V
 
 - Result: 
