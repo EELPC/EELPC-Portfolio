@@ -111,7 +111,7 @@ After integrating the switches, we completed the circuit connections and prepare
 
 | Member | Contribution |
 | --- | --- |
-| Lucas Abena | Schematic diagram & Build media |
+| Lucas Abena | Schematic diagram, Build documentation and Build media |
 
 ## Status
 
